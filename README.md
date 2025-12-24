@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am a Computer Engineering student. I am new to this, eager to learn and progress.
+
 <!--
 **lumfe24/lumfe24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
